@@ -544,6 +544,48 @@ button:focus-visible {
   opacity: 0.9;
 }
 
+
+
+.hiraya-hero__content {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(2rem, 5vw, 4rem);
+  border: none;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(19, 17, 39, 0.58),
+    rgba(12, 14, 29, 0.38)
+  );
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  box-shadow:
+    0 20px 70px rgba(0, 0, 0, 0.20),
+    0 0 65px rgba(139, 92, 246, 0.12);
+}
+
+.hiraya-hero__content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+
+  background: radial-gradient(
+    ellipse at 20% 0%,
+    rgba(167, 139, 250, 0.16),
+    transparent 65%
+  );
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+
+
+
 /* Hero responsive behavior */
 
 @media (max-width: 991.98px) {
@@ -2513,10 +2555,4 @@ body {
   margin: 0 !important;
   z-index: 100 !important;
   box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
-}
-
-.react-nav__actions {
-  display: flex;
-  align-items: center;
-  gap: 20px;
 }

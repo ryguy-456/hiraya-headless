@@ -1,9 +1,16 @@
 
+import DotField from './DotField'
+
 function Contact({ t }) {
   const content = t.contact
 
   return (
     <section id="contact" className="hiraya-section hiraya-contact">
+
+      <div className="hiraya-contact__background" aria-hidden="true">
+        <DotField />
+      </div>
+
       <div className="hiraya-container">
 
         <div className="hiraya-contact__card">
@@ -63,5 +70,4 @@ function Contact({ t }) {
     </section>
   )
 }
-
 export default Contact
