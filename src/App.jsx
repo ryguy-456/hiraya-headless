@@ -1,6 +1,7 @@
 
 import AccessibilityWidget from './components/AccessibilityWidget'
 import { useEffect, useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import './hiraya.css'
 import './react-theme.css'
 
@@ -55,6 +56,7 @@ function App() {
 
       <Chatbot />
       <AccessibilityWidget />
+      <Analytics />
     </>
   )
 }
